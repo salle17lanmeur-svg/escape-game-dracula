@@ -37,7 +37,17 @@ papier, des ciseaux, un stylo et (facultatif) un smartphone pour l'ambiance sono
 | `06-doc-j.html` | Énigme 5 — lettre cryptée de Jonathan + grille partielle |
 | `07-doc-k.html` | Énigme 6 — psautier + sceaux + caisse finale |
 | `08-cartes.html` | Cartes de rôle + indices graduels |
+| `09-fiche-eleve.html` | Fiche élève : carnet d'enquête + page de notes (2 pages) |
 | `style.css` | Feuille de style commune (papier ancien, format A4) |
+| `pdf/` | Les 9 documents déjà mis en page en **PDF A4 prêts à imprimer** |
+
+## Deux façons d'imprimer
+
+- **Le plus simple** : imprimer directement les fichiers du dossier `pdf/` (A4, échelle 100 %,
+  aucune mise en page à faire).
+- **Depuis les sources** : ouvrir chaque `.html` dans un navigateur → `Ctrl+P` → A4,
+  échelle 100 %, « graphiques d'arrière-plan » activé (utile pour modifier un document
+  avant impression, par exemple changer un nom ou un volume dans l'inventaire).
 
 ## Corrigé express (réservé au Maître du Jeu)
 
