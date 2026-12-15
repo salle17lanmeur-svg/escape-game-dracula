@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Documents E &amp; F — Le Demeter et sa ligne</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PAGE 1 : DOCUMENT E — JOURNAL DE BORD -->
+<div class="page">
+  <div class="frame">
+    <span class="doc-tag">Document E — Journal de bord du Demeter</span>
+    <h1 style="font-size:20pt;">Demeter — Varna → Londres</h1>
+    <p class="subtitle">Extraits consignés par la Lloyd's of London, archives maritimes — navire échoué à Whitby</p>
+
+    <div class="quote" style="margin-top:6mm;">
+      <p><strong>28 juillet.</strong> — Varna levé l'ancre à l'aube. Vent frais du nord-est. Cargo : cinquante caisses de terre, marquées du sceau de la maison. Équipage au complet.</p>
+      <p><strong>2 août.</strong> — Un homme a été vu la nuit, sur le gaillard d'arrière. Personne ne l'a vu monter. Il avait les yeux d'un animal dans le noir.</p>
+      <p><strong>8 août.</strong> — Le second a disparu. Le mousse refuse de descendre en cale : il dit qu'il y a quelque chose qui <em>respire</em> dans les caisses.</p>
+      <p><strong>12 août.</strong> — Trois hommes manquent à l'appel. Le vent est tombé. Nous ne bougeons plus.</p>
+      <p><strong>18 août.</strong> — La mer est vide. Le cuisinier dit que la nuit, une brume monte de la cale et va vers le avant.</p>
+      <p><strong>24 octobre</strong> <span class="small">(ajouté d'une autre main)</span> — Le navire s'est échoué à <strong>Whitby</strong> dans la tempête. Le capitaine fut trouvé mort, les mains liées au timon, un crucifix serré contre la poitrine. Aucun survivant. Les caisses ont été débarquées et vendues.</p>
+    </div>
+
+    <h3>Consigne glissée dans le journal (en marge, par Mina)</h3>
+    <p class="hand small">« Les assureurs numérotent chaque port de la ligne. Le code du cadenas, c'est : <em>le numéro du port de départ + le numéro du port d'arrivée + le nombre d'entrées du journal où l'inconnu apparaît</em>. »</p>
+  </div>
+</div>
+
+<!-- PAGE 2 : DOCUMENT F — CARTE DE LA LIGNE -->
+<div class="page">
+  <div class="frame">
+    <span class="doc-tag">Document F — Carte de la ligne, numérotation Lloyd's</span>
+    <h1 style="font-size:18pt;">Ligne de la mer Noire à l'Angleterre</h1>
+
+    <svg viewBox="0 0 700 400" style="width:100%; margin-top:5mm; background:rgba(210,225,235,.5); border:2px solid #4a3822;">
+      <!-- mer -->
+      <path d="M0,0 H700 V400 H0 Z" fill="rgba(190,210,225,.45)"/>
+      <!-- terre stylisée -->
+      <path d="M60,60 C160,30 240,90 300,60 C380,20 470,70 520,50 L520,20 L60,20 Z" fill="rgba(122,102,64,.30)"/>
+      <path d="M120,360 C220,330 320,380 430,350 L430,390 L120,390 Z" fill="rgba(122,102,64,.30)"/>
+      <path d="M560,120 C620,140 660,200 650,300 L690,300 L690,100 Z" fill="rgba(122,102,64,.30)"/>
+      <!-- route -->
+      <path d="M60,110 C130,150 170,200 210,190 C280,170 300,140 350,150 C420,165 430,220 470,240 C520,265 560,260 610,300" fill="none" stroke="#7a1f1f" stroke-width="3" stroke-dasharray="10,6"/>
+      <!-- ports -->
+      <g font-family="Georgia" font-size="15" fill="#2a1c0e">
+        <circle cx="60" cy="110" r="7" fill="#3a2b18"/><text x="60" y="90" text-anchor="middle" font-weight="bold">0</text><text x="60" y="135" text-anchor="middle">Galatz</text>
+        <circle cx="145" cy="143" r="7" fill="#3a2b18"/><text x="145" y="123" text-anchor="middle" font-weight="bold">1</text><text x="145" y="168" text-anchor="middle">Sulina</text>
+        <circle cx="210" cy="190" r="7" fill="#3a2b18"/><text x="210" y="170" text-anchor="middle" font-weight="bold">2</text><text x="210" y="215" text-anchor="middle">Constanza</text>
+        <circle cx="280" cy="153" r="7" fill="#3a2b18"/><text x="280" y="133" text-anchor="middle" font-weight="bold">3</text><text x="280" y="178" text-anchor="middle">Bosphore</text>
+        <circle cx="350" cy="150" r="9" fill="#7a1f1f"/><text x="350" y="128" text-anchor="middle" font-weight="bold" font-size="19">4</text><text x="350" y="175" text-anchor="middle" font-weight="bold">VARNA</text>
+        <circle cx="430" cy="212" r="7" fill="#3a2b18"/><text x="430" y="192" text-anchor="middle" font-weight="bold">5</text><text x="430" y="237" text-anchor="middle">Dardanelles</text>
+        <circle cx="470" cy="250" r="7" fill="#3a2b18"/><text x="470" y="230" text-anchor="middle" font-weight="bold">6</text><text x="470" y="275" text-anchor="middle">Gibraltar</text>
+        <circle cx="530" cy="262" r="7" fill="#3a2b18"/><text x="530" y="242" text-anchor="middle" font-weight="bold">7</text><text x="530" y="287" text-anchor="middle">La Corogne</text>
+        <circle cx="575" cy="282" r="7" fill="#3a2b18"/><text x="575" y="262" text-anchor="middle" font-weight="bold">8</text><text x="575" y="307" text-anchor="middle">Brest</text>
+        <circle cx="612" cy="300" r="9" fill="#7a1f1f"/><text x="612" y="278" text-anchor="middle" font-weight="bold" font-size="19">9</text><text x="612" y="325" text-anchor="middle" font-weight="bold">WHITBY</text>
+      </g>
+      <text x="350" y="380" text-anchor="middle" font-size="11" font-style="italic" font-family="Georgia" fill="#5c4a2c">« Numérotation des escales de la ligne, Lloyd's of London, registre 1890. »</text>
+    </svg>
+
+    <h3>Cadenas à code (2 chiffres)</h3>
+    <p class="center small">Composer le code sur le cadenas papier (page 3), puis le faire valider par le Maître du Jeu.</p>
+    <div class="lock">
+      <div class="slot" style="width:18mm;"></div>
+      <div class="slot" style="width:18mm;"></div>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 3 : CADENAS PAPIER -->
+<div class="page">
+  <div class="frame">
+    <span class="doc-tag">Accessoire — Cadenas papier à composer</span>
+    <h1 style="font-size:18pt;">Cadenas à deux roues</h1>
+    <p class="small center">Découper les deux disques et le corps du cadenas. Superposer les disques au centre du corps et les fixer avec une attache parisienne (ou une agrafe + un morceau de carton au dos). Tourner les roues pour afficher le code dans la fenêtre.</p>
+
+    <svg viewBox="0 0 700 430" style="width:100%;">
+      <!-- corps du cadenas -->
+      <g>
+        <rect x="40" y="120" width="260" height="180" rx="14" fill="rgba(74,56,34,.18)" stroke="#3a2b18" stroke-width="4"/>
+        <rect x="90" y="170" width="70" height="80" rx="6" fill="#fffdf5" stroke="#3a2b18" stroke-width="3"/>
+        <text x="125" y="195" text-anchor="middle" font-family="Georgia" font-size="14" fill="#5c4a2c">FENÊTRE</text>
+        <text x="125" y="225" text-anchor="middle" font-family="Georgia" font-size="22" fill="#3a2b18">1 6</text>
+        <text x="125" y="252" text-anchor="middle" font-family="Georgia" font-size="10" fill="#5c4a2c">(code d'exemple)</text>
+        <text x="170" y="330" text-anchor="middle" font-family="Georgia" font-size="12" font-style="italic" fill="#3a2b18">CORPS — percer le point central (✕) pour l'attache</text>
+        <path d="M170,300 L170,320 M160,310 L180,310" stroke="#3a2b18" stroke-width="2"/>
+      </g>
+      <!-- roue 1 -->
+      <g>
+        <circle cx="480" cy="210" r="90" fill="rgba(255,255,255,.6)" stroke="#3a2b18" stroke-width="3"/>
+        <circle cx="480" cy="210" r="8" fill="#3a2b18"/>
+        <g font-family="Georgia" font-size="20" fill="#2a1c0e" text-anchor="middle">
+          <text x="480" y="135">0</text><text x="528" y="152">1</text><text x="558" y="192">2</text><text x="558" y="238">3</text><text x="528" y="278">4</text>
+          <text x="480" y="295">5</text><text x="432" y="278">6</text><text x="402" y="238">7</text><text x="402" y="192">8</text><text x="432" y="152">9</text>
+        </g>
+        <text x="480" y="330" text-anchor="middle" font-family="Georgia" font-size="12" font-style="italic" fill="#3a2b18">ROUE DES DIZAINES — découper</text>
+      </g>
+      <!-- roue 2 -->
+      <g>
+        <circle cx="480" cy="210" r="52" fill="rgba(243,233,210,.9)" stroke="#3a2b18" stroke-width="2"/>
+        <g font-family="Georgia" font-size="15" fill="#2a1c0e" text-anchor="middle">
+          <text x="480" y="172">0</text><text x="506" y="184">1</text><text x="516" y="212">2</text><text x="506" y="240">3</text>
+          <text x="480" y="252">4</text><text x="454" y="240">5</text><text x="444" y="212">6</text><text x="454" y="184">7</text>
+        </g>
+        <text x="480" y="352" text-anchor="middle" font-family="Georgia" font-size="12" font-style="italic" fill="#3a2b18">ROUE SECONDAIRE (replier sous la première, hachurée au verso)</text>
+      </g>
+    </svg>
+
+    <div class="note-mj" style="margin-top:4mm;"><strong>Validation :</strong> quand la fenêtre affiche <strong>1 6</strong>, remettre les <strong>Documents G, H et I</strong> (dossier Lucy).</div>
+  </div>
+</div>
+
+</body>
+</html>
